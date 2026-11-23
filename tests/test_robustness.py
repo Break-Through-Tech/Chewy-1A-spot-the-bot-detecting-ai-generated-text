@@ -24,6 +24,12 @@ def test_matches_by_id_and_measures_known_drop():
     assert result["ai_transitions"].loc[1, 0] == 1
 
 
+def test_matching_labels_allow_different_numeric_dtypes():
+    original, paraphrased = exports()
+    paraphrased["label"] = paraphrased["label"].astype(float)
+    assert compare_predictions(original, paraphrased)["summary"].loc["accuracy", "change_pp"] == -25
+
+
 @pytest.mark.parametrize("problem", ["missing_id", "duplicate", "label", "source", "human", "invalid_prediction"])
 def test_rejects_unfair_or_invalid_comparisons(problem):
     original, paraphrased = exports()

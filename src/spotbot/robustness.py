@@ -13,9 +13,9 @@ def compare_predictions(original: pd.DataFrame, paraphrased: pd.DataFrame) -> di
     The caller must ensure IDs identify the same held-out answers, and that the
     same frozen model, vectorizer and decision threshold produced both files.
     """
-    required = {"example_id", "label", "source", "prediction"}
+    required = ["example_id", "label", "source", "prediction"]
     for name, frame in [("original", original), ("paraphrased", paraphrased)]:
-        missing = required - set(frame.columns)
+        missing = set(required) - set(frame.columns)
         if missing:
             raise ValueError(f"{name}: missing columns {sorted(missing)}")
         if frame.empty or frame[list(required)].isna().any().any():
@@ -35,7 +35,7 @@ def compare_predictions(original: pd.DataFrame, paraphrased: pd.DataFrame) -> di
         validate="one_to_one", sort=False,
     )
     for column in ["label", "source"]:
-        if not paired[f"{column}_original"].equals(paired[f"{column}_paraphrased"]):
+        if (paired[f"{column}_original"] != paired[f"{column}_paraphrased"]).any():
             raise ValueError(f"{column} differs between matched examples")
     human = paired["label_original"].eq(0)
     if (paired.loc[human, "prediction_original"] != paired.loc[human, "prediction_paraphrased"]).any():
