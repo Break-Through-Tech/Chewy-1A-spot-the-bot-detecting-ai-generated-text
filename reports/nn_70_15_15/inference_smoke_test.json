@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "note": "Interface smoke test only, not labeled evaluation.",
+  "output": {
+    "prediction": "Human",
+    "prob_ai": 0.11183486878871918,
+    "confidence": 0.8881651312112808,
+    "confidence_definition": "Probability assigned to the predicted class; not calibrated."
+  },
+  "input": "This is a short example supplied to the detector."
+}

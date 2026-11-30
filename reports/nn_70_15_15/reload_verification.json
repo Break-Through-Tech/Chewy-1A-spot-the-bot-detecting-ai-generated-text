@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "sample": "first 16 sorted training answers",
+  "max_abs_probability_difference": 0.0,
+  "threshold": 0.5
+}

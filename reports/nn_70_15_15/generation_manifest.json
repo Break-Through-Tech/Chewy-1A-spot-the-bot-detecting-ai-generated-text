@@ -1,0 +1,33 @@
+{
+  "model": "humarin/chatgpt_paraphraser_on_T5_base",
+  "revision": "d3ab1136f6c3d3d2f8031d07551d2054a5372a50",
+  "seed": 42,
+  "device": "cpu",
+  "do_sample": false,
+  "num_beams": 4,
+  "max_new_tokens": 192,
+  "early_stopping": true,
+  "input_chunk_tokens": 120,
+  "prefix": "paraphrase: ",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "tensorflow": "2.16.2",
+    "keras": "3.15.1",
+    "torch": "2.2.2",
+    "transformers": "4.39.3",
+    "sentencepiece": "0.2.0",
+    "huggingface-hub": "0.36.0",
+    "joblib": "1.5.2"
+  },
+  "input": {
+    "bytes": 242942,
+    "sha256": "e628151354dee4dc48f1d7c9e77e9aef409ec251c77dfa38dd0eb6cb539aa9ff"
+  },
+  "output": {
+    "bytes": 250340,
+    "sha256": "679ddedcc9f6a9595826229187364bcac8a8c1f67b913d2068e3fb51951b6902"
+  },
+  "quality_review": "No human approvals; all NEEDS_REVIEW"
+}

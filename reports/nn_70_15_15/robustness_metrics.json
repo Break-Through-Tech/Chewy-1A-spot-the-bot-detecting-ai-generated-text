@@ -1,0 +1,586 @@
+{
+  "baseline": {
+    "macro_f1": 0.9649921232277263,
+    "accuracy": 0.965,
+    "per_class": {
+      "human": {
+        "precision": 0.979381443298969,
+        "recall": 0.95,
+        "f1": 0.9644670050761421,
+        "support": 100
+      },
+      "ai": {
+        "precision": 0.9514563106796117,
+        "recall": 0.98,
+        "f1": 0.9655172413793104,
+        "support": 100
+      }
+    },
+    "confusion_matrix": [
+      [
+        95,
+        5
+      ],
+      [
+        2,
+        98
+      ]
+    ],
+    "per_domain": {
+      "finance": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "medicine": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "open_qa": {
+        "macro_f1": 0.9,
+        "accuracy": 0.9,
+        "per_class": {
+          "human": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            2
+          ],
+          [
+            2,
+            18
+          ]
+        ]
+      },
+      "reddit_eli5": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "wiki_csai": {
+        "macro_f1": 0.9245757385292269,
+        "accuracy": 0.925,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.918918918918919,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1": 0.9302325581395349,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            3
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      }
+    }
+  },
+  "paraphrased": {
+    "macro_f1": 0.8896025692492975,
+    "accuracy": 0.89,
+    "per_class": {
+      "human": {
+        "precision": 0.8482142857142857,
+        "recall": 0.95,
+        "f1": 0.8962264150943396,
+        "support": 100
+      },
+      "ai": {
+        "precision": 0.9431818181818182,
+        "recall": 0.83,
+        "f1": 0.8829787234042553,
+        "support": 100
+      }
+    },
+    "confusion_matrix": [
+      [
+        95,
+        5
+      ],
+      [
+        17,
+        83
+      ]
+    ],
+    "per_domain": {
+      "finance": {
+        "macro_f1": 0.9749843652282677,
+        "accuracy": 0.975,
+        "per_class": {
+          "human": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "medicine": {
+        "macro_f1": 0.9749843652282677,
+        "accuracy": 0.975,
+        "per_class": {
+          "human": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "open_qa": {
+        "macro_f1": 0.797979797979798,
+        "accuracy": 0.8,
+        "per_class": {
+          "human": {
+            "precision": 0.75,
+            "recall": 0.9,
+            "f1": 0.8181818181818182,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1": 0.7777777777777778,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            2
+          ],
+          [
+            6,
+            14
+          ]
+        ]
+      },
+      "reddit_eli5": {
+        "macro_f1": 0.949874686716792,
+        "accuracy": 0.95,
+        "per_class": {
+          "human": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            2,
+            18
+          ]
+        ]
+      },
+      "wiki_csai": {
+        "macro_f1": 0.7474747474747474,
+        "accuracy": 0.75,
+        "per_class": {
+          "human": {
+            "precision": 0.7083333333333334,
+            "recall": 0.85,
+            "f1": 0.7727272727272727,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.8125,
+            "recall": 0.65,
+            "f1": 0.7222222222222222,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            3
+          ],
+          [
+            7,
+            13
+          ]
+        ]
+      }
+    }
+  },
+  "degradation": {
+    "baseline_ai_recall": 0.98,
+    "paraphrased_ai_recall": 0.83,
+    "ai_recall_change": -0.15000000000000002,
+    "ai_to_human_flip_rate": 0.15,
+    "conditional_evasion_rate": 0.15306122448979592,
+    "mean_probability_change": -0.17758838832378387,
+    "median_probability_change": -0.011494427919387817,
+    "n_ai": 100,
+    "macro_f1_change": -0.07538955397842884,
+    "accuracy_change": -0.07499999999999996
+  },
+  "per_domain": {
+    "finance": {
+      "baseline_ai_recall": 1.0,
+      "paraphrased_ai_recall": 0.95,
+      "ai_recall_change": -0.050000000000000044,
+      "ai_to_human_flip_rate": 0.05,
+      "conditional_evasion_rate": 0.05,
+      "mean_probability_change": -0.08687015622854233,
+      "median_probability_change": -0.0020183920860290527,
+      "n_ai": 20
+    },
+    "medicine": {
+      "baseline_ai_recall": 1.0,
+      "paraphrased_ai_recall": 0.95,
+      "ai_recall_change": -0.050000000000000044,
+      "ai_to_human_flip_rate": 0.05,
+      "conditional_evasion_rate": 0.05,
+      "mean_probability_change": -0.07992559671401978,
+      "median_probability_change": -0.0012139678001403809,
+      "n_ai": 20
+    },
+    "open_qa": {
+      "baseline_ai_recall": 0.9,
+      "paraphrased_ai_recall": 0.7,
+      "ai_recall_change": -0.20000000000000007,
+      "ai_to_human_flip_rate": 0.2,
+      "conditional_evasion_rate": 0.2222222222222222,
+      "mean_probability_change": -0.20443768799304962,
+      "median_probability_change": -0.02010215073823929,
+      "n_ai": 20
+    },
+    "reddit_eli5": {
+      "baseline_ai_recall": 1.0,
+      "paraphrased_ai_recall": 0.9,
+      "ai_recall_change": -0.09999999999999998,
+      "ai_to_human_flip_rate": 0.1,
+      "conditional_evasion_rate": 0.1,
+      "mean_probability_change": -0.12428917735815048,
+      "median_probability_change": -0.004835397005081177,
+      "n_ai": 20
+    },
+    "wiki_csai": {
+      "baseline_ai_recall": 1.0,
+      "paraphrased_ai_recall": 0.65,
+      "ai_recall_change": -0.35,
+      "ai_to_human_flip_rate": 0.35,
+      "conditional_evasion_rate": 0.35,
+      "mean_probability_change": -0.39241939783096313,
+      "median_probability_change": -0.2002730369567871,
+      "n_ai": 20
+    }
+  },
+  "semantically_approved_subset": null,
+  "limitation": "All candidates await human semantic review. Automated checks are not human approval.",
+  "strongest_domains_by_paraphrased_ai_recall": [
+    "finance",
+    "medicine"
+  ],
+  "weakest_domains_by_paraphrased_ai_recall": [
+    "wiki_csai"
+  ],
+  "original_200_baseline": {
+    "macro_f1": 0.9649921232277263,
+    "accuracy": 0.965,
+    "per_class": {
+      "human": {
+        "precision": 0.979381443298969,
+        "recall": 0.95,
+        "f1": 0.9644670050761421,
+        "support": 100
+      },
+      "ai": {
+        "precision": 0.9514563106796117,
+        "recall": 0.98,
+        "f1": 0.9655172413793104,
+        "support": 100
+      }
+    },
+    "confusion_matrix": [
+      [
+        95,
+        5
+      ],
+      [
+        2,
+        98
+      ]
+    ],
+    "per_domain": {
+      "finance": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "medicine": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "open_qa": {
+        "macro_f1": 0.9,
+        "accuracy": 0.9,
+        "per_class": {
+          "human": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            2
+          ],
+          [
+            2,
+            18
+          ]
+        ]
+      },
+      "reddit_eli5": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "ai": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      },
+      "wiki_csai": {
+        "macro_f1": 0.9245757385292269,
+        "accuracy": 0.925,
+        "per_class": {
+          "human": {
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.918918918918919,
+            "support": 20
+          },
+          "ai": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1": 0.9302325581395349,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            3
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      }
+    }
+  },
+  "excluded_generation_ids": []
+}
