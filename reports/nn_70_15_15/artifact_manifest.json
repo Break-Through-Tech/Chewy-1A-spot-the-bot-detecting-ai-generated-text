@@ -1,0 +1,46 @@
+{
+  "artifacts/nn_70_15_15/training_started.json": {
+    "bytes": 853,
+    "sha256": "bca243ad1da59e8960559695641beda7d86e482801da3810713e2766e156c332"
+  },
+  "artifacts/nn_70_15_15/all_original_predictions.csv": {
+    "bytes": 245668,
+    "sha256": "e2130145ddf3a49d7d99c87ece7b1c9ab530b74f0ebaca8de8bbe01ad126f364"
+  },
+  "artifacts/nn_70_15_15/paraphrased_cohort.csv": {
+    "bytes": 250340,
+    "sha256": "679ddedcc9f6a9595826229187364bcac8a8c1f67b913d2068e3fb51951b6902"
+  },
+  "artifacts/nn_70_15_15/test_evaluation_started.json": {
+    "bytes": 794,
+    "sha256": "e4af04f8a41851a33da3e78d1e6f57d2f4105d5b1c4f6d10b9b345ebd2791f55"
+  },
+  "artifacts/nn_70_15_15/original_cohort.csv": {
+    "bytes": 242942,
+    "sha256": "e628151354dee4dc48f1d7c9e77e9aef409ec251c77dfa38dd0eb6cb539aa9ff"
+  },
+  "artifacts/nn_70_15_15/baseline_predictions.csv": {
+    "bytes": 245668,
+    "sha256": "e2130145ddf3a49d7d99c87ece7b1c9ab530b74f0ebaca8de8bbe01ad126f364"
+  },
+  "artifacts/nn_70_15_15/ai_pairs.csv": {
+    "bytes": 7826,
+    "sha256": "eb6a61dba597e16f8c5f00df5615d74291449db624ec694ae3fb63ce64f5bd9c"
+  },
+  "artifacts/nn_70_15_15/paraphrased_predictions.csv": {
+    "bytes": 233176,
+    "sha256": "653750ee86a2ade24629346a00406815ca878d0090d9c1cb8c604c9e24393a15"
+  },
+  "artifacts/nn_70_15_15/bundle/metadata.json": {
+    "bytes": 1740,
+    "sha256": "066da2cff6388c474249f54ecd8a6ac3a839cf120530fa748980a5f1f42b582a"
+  },
+  "artifacts/nn_70_15_15/bundle/model.keras": {
+    "bytes": 15416090,
+    "sha256": "4ff897ece4828cb51cb56393d3d0313429ef9dc7144fd65e095f3cbbd35bdfc9"
+  },
+  "artifacts/nn_70_15_15/bundle/vectorizer.joblib": {
+    "bytes": 773766,
+    "sha256": "00e45fa4ea3783aa7893caf783c9b2857d96cedc450b2f0c6633c809eb5dbc1a"
+  }
+}

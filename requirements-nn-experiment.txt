@@ -1,0 +1,12 @@
+# Isolated Python 3.11 environment for Aryaman's experimental pipeline.
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+tensorflow==2.16.2
+keras==3.15.1
+torch==2.2.2
+transformers==4.39.3
+sentencepiece==0.2.0
+huggingface-hub==0.36.0
+joblib==1.5.2
+pytest==8.4.2
