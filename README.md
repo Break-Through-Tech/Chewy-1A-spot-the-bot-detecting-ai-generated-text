@@ -18,7 +18,7 @@ The manager/advisor-provided project scope and future milestones live in
 | Aryaman Mehra | @Aryaman0333 | Data preprocessing, feature engineering, data validation |
 | Eliza Lamar | @elizalamarr | Model selection, hyperparameter tuning, model training and optimization |
 | Khanh-Thu Ngo | @Clementine27 | Model evaluation, performance analysis, results interpretation |
-| Tom Nguyen | @matchalatte2609 | Project contributions |
+| Tom Nguyen | @matchalatte2609 | Linear SVM model (TF-IDF), deployed live detector web app demo, final demo and documentation |
 | Harsha Minakanti | @harzhaa | Data preprocessing, feature engineering, model development |
 | Ziri Ekpe | @Ziri06 | Data preprocessing, model development, performance analysis  |
 
