@@ -1,13 +1,83 @@
 # Spot the Bot: Detecting AI-Generated Text
 
-This Break Through Tech AI Studio project builds a human-vs-AI text classifier
-using the HC3 Human ChatGPT Comparison Corpus. The September milestone focuses
-on data understanding and preparation: reproducible HC3 loading, data-quality
-checks, question-group train/validation/test splitting, answer expansion,
-leakage checks, and EDA.
+Our Break Through Tech AI Studio team used the HC3 Human ChatGPT Comparison Corpus to classify answers as human-written or AI-generated. We compared models using macro-F1 so that both classes count equally despite the dataset imbalance.
 
-The manager/advisor-provided project scope and future milestones live in
-[`Challenge-Project-Overview.md`](Challenge-Project-Overview.md).
+## Why this matters to Chewy
+
+This is a Break Through Tech AI Studio challenge from Chewy.com, an online
+pet-supplies retailer. Shoppers rely on what they read when choosing products for
+their pets, so it helps to know where that text came from. A detector like this
+could help flag vendor-submitted product descriptions, customer reviews, or
+support content that appears AI-generated, so that a person can check it for
+accuracy and authenticity.
+
+Our models were trained only on HC3 question-and-answer text, not on vendor or
+review content. They would need to be validated on that kind of text before use,
+and a flag should prompt human review, not automatic rejection.
+
+## Results at a glance
+
+The fine-tuned transformer (listed as "Logistic - Transformer" in the
+[comparison table](#final-test-comparison)) had the highest reported held-out test
+macro-F1 (**0.9891**) and accuracy (**99.04%**). On the validation set, the TF-IDF
+neural network scored **0.9819** macro-F1 and logistic regression **0.9761**;
+those are not test scores, so compare them with care. All results describe HC3
+only.
+
+## What the data shows
+
+These charts cover all 81,770 cleaned answers. To rebuild them, run
+`python docs/figures/make_figures.py`.
+
+![Histogram of answer length: human answers peak at 20 to 40 words, AI answers at 160 to 200 words](docs/figures/answer_length_by_label.png)
+
+**Answer length by label.** The median AI answer is about twice as long as the
+median human answer (174.5 vs. 84 words), while human answers have a much longer
+tail. A model could partly rely on length instead of writing style, so we treat
+it as a confound.
+
+![Stacked bars of answers per domain: Reddit ELI5 has 64,457, far more than any other domain](docs/figures/domain_balance.png)
+
+**Domain balance.** Reddit ELI5 supplies 79% of all answers, and the AI share
+ranges from 25% there to 75% in open Q&A. Overall scores mostly reflect Reddit,
+so per-domain results matter.
+
+## Why these models, and why macro-F1
+
+Logistic regression on TF-IDF features is our baseline: it is fast to train and
+its word weights can be inspected. A linear SVM is a second linear model suited to
+the same sparse, high-dimensional features. Decision tree and gradient boosting
+test whether non-linear rules help. Neural networks (on TF-IDF features and on
+learned word embeddings) cover the deep-learning milestone. A RoBERTa transformer
+with a LoRA adapter tests whether pretrained language context adds anything while
+training under 1% of its parameters.
+
+Macro-F1 is our main metric because the data is about 68% human and 32% AI.
+Always predicting "human" scores 67.9% accuracy on the test set but only 0.40
+macro-F1, since macro-F1 weights the F1 of both classes equally. We report
+accuracy and per-class precision and recall alongside it.
+
+## Next steps
+
+With more time, we would:
+
+- Test on text from newer AI models and from sources outside HC3, whose ChatGPT
+  answers date from early 2023.
+- Complete the paraphrase-robustness evaluation and report how much each model's
+  macro-F1 drops when AI text is reworded to evade detection.
+- Validate on Chewy-style text (product descriptions, reviews, support messages)
+  and set a decision threshold that rarely flags human writers by mistake.
+- Measure how much the models depend on answer length and domain, for example by
+  comparing results within length bands.
+
+## Start here
+
+1. Follow [Setup](#setup) to install the dependencies.
+2. Inspect the [sample CSV](data/hc3_sample.csv) and [data schema](data/README.md), then [download HC3](#getting-hc3) for the full experiment.
+3. Open the [data exploration notebook](notebooks/Chewy_1A.ipynb) for preparation and visualizations or the [TF-IDF logistic regression notebook](notebooks/02_tfidf_logistic_regression.ipynb) for a model example.
+4. Use the [shared training and evaluation guide](#milestone-2-shared-setup) to reproduce the splits and calculate metrics.
+
+See the [challenge overview](Challenge-Project-Overview.md) for the original scope and milestones.
 
 ## Team Members
 
@@ -38,8 +108,7 @@ Implemented September data-preparation pieces:
 - Tests for the core data-preparation invariants.
 - Notebook narrative for September EDA and TF-IDF feature-preparation checks.
 
-October modeling, neural networks, robustness experiments, deployment, Streamlit,
-and API work are intentionally out of scope for this cleanup.
+See the [modeling section](#milestone-2-shared-setup) for the work that followed this milestone.
 
 ## Repository Structure
 
@@ -52,6 +121,8 @@ and API work are intentionally out of scope for this cleanup.
 │   ├── README.md                    # Raw vs expanded data documentation
 │   ├── download_hc3.py              # Downloads raw HC3 to data/hc3_all.csv
 │   └── hc3_sample.csv               # Small committed expanded preview
+├── docs/
+│   └── figures/                     # README charts and the script that builds them
 ├── notebooks/
 │   └── Chewy_1A.ipynb               # September EDA/data-prep narrative
 ├── src/
@@ -225,6 +296,11 @@ using validation. Leave AUC blank if it was not calculated.
 | Neural Network | 0.9791 | 0.9817 | 0.9888 | 0.9843 | 0.9670 | 0.9763 | |
 | Gradient Boosting | 0.9662 | 0.9707 | 0.98 | 0.98 | 0.96 | 0.95 | |
 
+**Reading this table:** the Logistic Regression, Neural Network TF-IDF, and
+Gradient Boosting rows are currently validation-set scores, not test scores. The
+Linear SVM row is blank because that run used a different split (see
+[`notebooks/Chewy_1A_Tom.ipynb`](notebooks/Chewy_1A_Tom.ipynb)).
+
 ## Dataset Limitations
 
 - HC3 answers come from early-2023 ChatGPT-era generations, so model drift is a risk.
@@ -234,3 +310,7 @@ using validation. Leave AUC blank if it was not calculated.
 - Some HC3 rows contain upstream collection artifacts or misaligned answer content; the September policy removes only clear system artifacts and documents suspicious data-quality cases rather than manually repairing them.
 - Exact human answers can recur under near-duplicate questions, so the canonical split keeps answer-linked question components together.
 - The held-out test split should not be used for model or hyperparameter selection.
+
+## License
+
+No license has been chosen yet. It is pending approval from our challenge advisor.
