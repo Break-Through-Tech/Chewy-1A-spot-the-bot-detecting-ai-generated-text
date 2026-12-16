@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "origin": "70_15_15 test only",
+  "counts": {
+    "human": 100,
+    "ai": 100
+  },
+  "per_domain_per_class": 20,
+  "unique_ids": 200,
+  "cohort_file": {
+    "bytes": 242942,
+    "sha256": "e628151354dee4dc48f1d7c9e77e9aef409ec251c77dfa38dd0eb6cb539aa9ff"
+  },
+  "question_answer_component_overlap_with_train_validation": 0
+}

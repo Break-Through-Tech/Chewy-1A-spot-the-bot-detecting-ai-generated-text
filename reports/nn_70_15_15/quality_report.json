@@ -1,0 +1,23 @@
+{
+  "rows": 100,
+  "structurally_valid": 100,
+  "needs_review": 100,
+  "human_approved": 0,
+  "generation_errors": 0,
+  "duplicate_paraphrase_rows": 0,
+  "flag_counts": {
+    "length_ratio": 7,
+    "changed_numbers": 3
+  },
+  "length_ratio": {
+    "count": 100.0,
+    "mean": 0.8977887951653224,
+    "std": 0.11604067939544467,
+    "min": 0.3876651982378855,
+    "25%": 0.8576447874121998,
+    "50%": 0.9293313218876347,
+    "75%": 0.9759673536973877,
+    "max": 1.0652346857597454
+  },
+  "limitation": "Lexical cosine, numeric checks and length flags do not verify semantic equivalence. All candidates need human review."
+}

@@ -1,0 +1,18 @@
+{
+  "base_commit": "f599c13e830d17f0f09a4c0d9356ef4939efe515",
+  "note": "Bundle source_commit denotes the base revision; these hashes identify the new pipeline source.",
+  "files": {
+    "src/spotbot/nn_experiment.py": {
+      "sha256": "b0fe68ce74fc8838cb2244a6f88dde65367ff51e7cedeafc96e4d38274b3ae8e",
+      "bytes": 18515
+    },
+    "src/spotbot/nn_inference.py": {
+      "sha256": "7a5f18ae08801b4bb205687f0828a4722a08f6243db2f760db0cc0eb308a7316",
+      "bytes": 2337
+    },
+    "src/spotbot/nn_robustness.py": {
+      "sha256": "3a6f264d0ce00837d45582a081c44dc5c14a747fbd673fc7b0f7811372dc7b4c",
+      "bytes": 6991
+    }
+  }
+}
